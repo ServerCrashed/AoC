@@ -1,7 +1,7 @@
 from collections import Counter
 import math
 
-file_path = "input.txt"
+file_path = "../input.txt"
 
 with open(file_path, 'r') as f:
     ids = [int(i) for i in f]
